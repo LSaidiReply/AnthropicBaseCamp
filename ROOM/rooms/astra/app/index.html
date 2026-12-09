@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ASTRA room</title>
+  <style>
+    html, body, #root { margin: 0; height: 100%; background: #050506; overflow: hidden; }
+    .ui { position: fixed; left: 16px; bottom: 16px; display: flex; align-items: center; gap: 12px; color: #c8ccd1; font: 13px system-ui, sans-serif; }
+    .ui button { background: #1b1c20ee; color: #e9e9ec; border: 1px solid #52545b; border-radius: 6px; padding: 8px 12px; font: inherit; cursor: pointer; }
+    .ui button:hover:not(:disabled) { background: #2a2b31; }
+    .ui button:focus-visible { outline: 2px solid #e9e9ec; outline-offset: 3px; }
+    .ui button:disabled { opacity: .55; cursor: default; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
