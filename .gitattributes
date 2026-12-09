@@ -1,0 +1,6 @@
+*.glb binary
+*.bin binary
+*.jpg binary
+*.png binary
+*.ktx2 binary
+*.wasm binary

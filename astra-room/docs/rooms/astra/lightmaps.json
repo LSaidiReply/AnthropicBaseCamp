@@ -1,0 +1,26 @@
+{
+ "Ceiling": {
+  "file": "lm_ceiling.jpg",
+  "scale": 5.7485
+ },
+ "Floor": {
+  "file": "lm_floor.jpg",
+  "scale": 0.784
+ },
+ "Rug": {
+  "file": "lm_rug.jpg",
+  "scale": 0.8284
+ },
+ "Walls": {
+  "file": "lm_walls.jpg",
+  "scale": 2.4721
+ },
+ "Props": {
+  "file": "lm_props.jpg",
+  "scale": 5.465
+ },
+ "Chair": {
+  "file": "lm_chair.jpg",
+  "scale": 0.1675
+ }
+}

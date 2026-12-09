@@ -1,0 +1,14 @@
+{
+ "Garment_Trousers": {
+  "atlas_m": [
+   1.3983,
+   2.2303
+  ]
+ },
+ "Garment_TShirt": {
+  "atlas_m": [
+   1.0464,
+   1.6334
+  ]
+ }
+}

@@ -1,0 +1,81 @@
+{
+  "character": "ignis",
+  "saved_at": "2026-11-28T12:57:48Z",
+  "materials": [
+    {
+      "material_name": "Eyebrows_M_Dense_CardMesh_Group0_LOD0_CardMat",
+      "kind": "hair",
+      "params": {
+        "base_color": [
+          0.048952105465071366,
+          0.03173789477531618,
+          0.018773684204770293,
+          1.0
+        ],
+        "alpha_clip": true,
+        "alpha_channel": "r",
+        "alpha_stem": "Eyebrows_M_Dense_CardsAtlas_Attribute",
+        "roughness": 0.55,
+        "ignore_gltf_map": true
+      },
+      "textures": {}
+    },
+    {
+      "material_name": "Hair_S_Messy_CardsMesh_Group0_LOD0_CardMat",
+      "kind": "hair",
+      "params": {
+        "base_color": [
+          0.036657879994593516,
+          0.011778458281923391,
+          0.006149036390439332,
+          1.0
+        ],
+        "alpha_clip": true,
+        "alpha_channel": "r",
+        "alpha_stem": "Hair_S_Messy_CardsAtlas_Attribute",
+        "roughness": 0.55,
+        "ignore_gltf_map": true
+      },
+      "textures": {}
+    },
+    {
+      "material_name": "SKM_NewMetaHumanCharacter_FaceMesh.001_LashMat",
+      "kind": "face_accessory",
+      "face_slot": "eyelashes",
+      "params": {
+        "base_color": [
+          0.048952105465071366,
+          0.03173789477531618,
+          0.018773684204770293,
+          1.0
+        ],
+        "alpha_clip": true,
+        "roughness": 0.55,
+        "ignore_gltf_map": true
+      },
+      "textures": {
+        "alpha": "textures/T_Eyelashes_S_Sparse_Coverage.png"
+      }
+    },
+    {
+      "material_name": "MI_Face_Skin_Baked_LOD0_VT_SKM_NewMetaHumanCharacter_FaceMesh",
+      "kind": "skin",
+      "params": {
+        "role": "face"
+      },
+      "textures": {
+        "micro_normal": "textures/SkinMicro_face_N.png"
+      }
+    },
+    {
+      "material_name": "MI_Body_Baked_VT_SKM_NewMetaHumanCharacter_BodyMesh",
+      "kind": "skin",
+      "params": {
+        "role": "body"
+      },
+      "textures": {
+        "micro_normal": "textures/SkinMicro_body_N.png"
+      }
+    }
+  ]
+}

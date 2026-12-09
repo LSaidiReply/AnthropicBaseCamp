@@ -1,0 +1,58 @@
+{
+  "Walls": {
+    "file": "on_walls.jpg",
+    "scale": 2.38243,
+    "dark": {
+      "file": "dark_walls.jpg",
+      "scale": 0.11188
+    }
+  },
+  "Floor": {
+    "file": "on_floor.jpg",
+    "scale": 0.83641,
+    "dark": {
+      "file": "dark_floor.jpg",
+      "scale": 0.27023
+    }
+  },
+  "Rug": {
+    "file": "on_rug.jpg",
+    "scale": 1.22197,
+    "dark": {
+      "file": "dark_rug.jpg",
+      "scale": 0.16465
+    }
+  },
+  "Ceiling": {
+    "file": "on_ceiling.jpg",
+    "scale": 4.42502,
+    "dark": {
+      "file": "dark_ceiling.jpg",
+      "scale": 0.94109
+    }
+  },
+  "Joinery": {
+    "file": "on_joinery.jpg",
+    "scale": 2.18685,
+    "dark": {
+      "file": "dark_joinery.jpg",
+      "scale": 1.20255
+    }
+  },
+  "Chair": {
+    "file": "on_chair.jpg",
+    "scale": 0.55581,
+    "dark": {
+      "file": "dark_chair.jpg",
+      "scale": 0.037
+    }
+  },
+  "Props": {
+    "file": "on_props.jpg",
+    "scale": 4.34856,
+    "dark": {
+      "file": "dark_props.jpg",
+      "scale": 0.05805
+    }
+  }
+}

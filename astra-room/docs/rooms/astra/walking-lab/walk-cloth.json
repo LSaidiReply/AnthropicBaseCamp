@@ -1,0 +1,20 @@
+{
+  "duration": 0.9666666388511658,
+  "n": 48,
+  "shirt": {
+    "vertices": 10282,
+    "peak": 0.059748660773038864,
+    "screenedCrossings": [
+      5780.0,
+      4.0
+    ]
+  },
+  "pants": {
+    "vertices": 5303,
+    "peak": 0.05553177744150162,
+    "screenedCrossings": [
+      3498.0,
+      0.0
+    ]
+  }
+}
